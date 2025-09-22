@@ -1,0 +1,9 @@
+{
+	"name": "ADFnewproc",
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e1f8c467-6c20-480b-8030-0cb982232340",
+		"tenantId": "340082c4-08ff-4a1b-b9c6-15a37011dcd7"
+	}
+}
